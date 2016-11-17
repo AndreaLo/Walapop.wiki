@@ -4,24 +4,24 @@
 En primer lugar el usuario tendrá que registrarse tanto si queire ser vendedor como comprador.
 Aunque tiene la opción de ver los productos en venta sin estar logeado.
 
--login
--registro (formulario editable posteriormente en ajustes)
+- Login
+- Registro (formulario editable posteriormente en ajustes)
 
 **PANEL USUARIO (PANTALLA PRINCIPAL)**
 El usuario tiene la opción de ajustar la busqueda de productos mediante los filtros enumerados a continuación.
 
--buscador por producto ('tag' busca en descripcion y nombre)
--buscador por zona (ciudad)
--filtro por rango de precio
--Filtrocategoria
--filtro Distancia
--Filtro fecha
--Marcadores (intercambio boleano)
--Marcadores (Hago envío boleano)
--Marcador (precio negociable boleano)
--Ordenar por proximidad
--Ordenar por precio
--Ordenar por últimos publicados (fecha)
+- Buscador por producto ('tags' busca en descripcion y nombre)
+- Buscador por zona (ciudad)
+- Filtro por rango de precio
+- Filtro categoria
+- Filtro Distancia
+- Filtro fecha
+- Marcadores (intercambio boleano)
+- Marcadores (Hago envío boleano)
+- Marcador (precio negociable boleano)
+- Ordenar por proximidad
+- Ordenar por precio
+- Ordenar por últimos publicados (fecha)
 
 **INTERACCIÓN USUARIOS**
  
@@ -33,32 +33,33 @@ También se podrán tanto dar como recibir valoraciones de las transacciones. A 
 
 **MENÚ USUARIO**
 
--Mensajes (imagen y chat tipo wasa, ordenado por fecha)
--Categorias (muestra por la categoria que eligas del desplegable)
--Ciudades (muestra por la ciudad que eligas del desplegable)
--Invita a tus amigos (compartir por las redes sociales)
--FAQ () 
--Dar de alta producto (formulario con fotos)
--ver producto (ficha producto)
+- Mensajes (imagen y chat tipo wasa, ordenado por fecha)
+- Categorias (muestra por la categoria que eligas del desplegable)
+- Ciudades (muestra por la ciudad que eligas del desplegable)
+- Invita a tus amigos (compartir por las redes sociales)
+- FAQ () 
+- Dar de alta producto (formulario con fotos)
+- Ver producto (ficha producto)
+
 FICHA PRODUCTO (CUANDO LO VAS A COMPRAR)
-        * Favoritos
-        * Contador favoritos
-        * Compartir
-        * Contador visitas
-        * Puntuar respuesta (5 estrellas)
-        * Mapa, dirección
-        * Descripcion, titulo, precio
-        * Vendedor, con opción a ver perfil
-        * Tiempo desde la publicación
-        * Enlace a iniciar chat
-        * Desactivar producto (icono reloj de arena, automatico)
-        * Trato hecho (icono manos, cuando se cierra el trato)
+        - Favoritos
+        - Contador favoritos
+        - Compartir
+        - Contador visitas
+        - Puntuar respuesta (5 estrellas)
+        - Mapa, dirección
+        - Descripcion, titulo, precio
+        - Vendedor, con opción a ver perfil
+        - Tiempo desde la publicación
+        - Enlace a iniciar chat
+        - Desactivar producto (icono reloj de arena, automatico)
+        - Trato hecho (icono manos, cuando se cierra el trato)
 
 **FICHA PRODUCTO (CUANDO LO VAS A COMPRAR)**
--Igual que la ficha 'cuando lo vas a comprar' pero editable.
-+ Botón reservar: (logo reserva)
-+ Botón vendido : (logo trato hecho)
-+ Borrar producto (editable)
+- Igual que la ficha 'cuando lo vas a comprar' pero editable.
+- + Botón reservar: (logo reserva)
+- + Botón vendido : (logo trato hecho)
+- + Borrar producto (editable)
 
 
 **PERFIL USUARIO**
