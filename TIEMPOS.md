@@ -23,5 +23,5 @@
 |Perfil usuario|4||
 |Comentario Valoraciones|2||
 |Mapa|?||
-|TOTAL|34.25|
+|**TOTAL**|34.25|
 
