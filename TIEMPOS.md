@@ -21,5 +21,7 @@
 |Borrar|0.25||
 |Boton vendido|0.5||
 |Perfil usuario|4||
-|Comentario Valoraciones|||
+|Comentario Valoraciones|2||
+|Mapa|?||
+|TOTAL||
 
