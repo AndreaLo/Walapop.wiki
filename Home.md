@@ -41,19 +41,19 @@ También se podrán tanto dar como recibir valoraciones de las transacciones. A 
 - Dar de alta producto (formulario con fotos)
 - Ver producto (ficha producto)
 
-**FICHA PRODUCTO** (CUANDO LO VAS A COMPRAR)
-        - Favoritos
-        - Contador favoritos
-        - Compartir
-        - Contador visitas
-        - Puntuar respuesta (5 estrellas)
-        - Mapa, dirección
-        - Descripcion, titulo, precio
-        - Vendedor, con opción a ver perfil
-        - Tiempo desde la publicación
-        - Enlace a iniciar chat
-        - Desactivar producto (icono reloj de arena, automatico)
-        - Trato hecho (icono manos, cuando se cierra el trato)
+**FICHA PRODUCTO (cuando lo vas a comprar)**
+- Favoritos
+- Contador favoritos
+- Compartir
+- Contador visitas
+- Puntuar respuesta (5 estrellas)
+- Mapa, dirección
+- Descripcion, titulo, precio
+- Vendedor, con opción a ver perfil
+- Tiempo desde la publicación
+- Enlace a iniciar chat
+- Desactivar producto (icono reloj de arena, automatico)
+- Trato hecho (icono manos, cuando se cierra el trato)
 
 **FICHA PRODUCTO (CUANDO LO VAS A COMPRAR)**
 - Igual que la ficha 'cuando lo vas a comprar' pero editable.
