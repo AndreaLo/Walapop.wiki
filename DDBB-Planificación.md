@@ -15,6 +15,13 @@
 - nombre
 - orden
 
+**MENSAJES**
+- idConversacion
+- idUsuario
+- mensaje
+- fechasConHora
+
+
 **PRODUCTOS**
 - idVendedor (enlaza con USUARIOS)
 - idComprador (enlaza con USUARIOS)
