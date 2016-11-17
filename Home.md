@@ -1,6 +1,7 @@
 # FUNCIONALIDADES
 
 **PANTALLA PRINCIPAL**
+
 En primer lugar el usuario tendrá que registrarse tanto si queire ser vendedor como comprador.
 Aunque tiene la opción de ver los productos en venta sin estar logeado.
 
@@ -8,6 +9,7 @@ Aunque tiene la opción de ver los productos en venta sin estar logeado.
 - Registro (formulario editable posteriormente en ajustes)
 
 **PANEL USUARIO (PANTALLA PRINCIPAL)**
+
 El usuario tiene la opción de ajustar la busqueda de productos mediante los filtros enumerados a continuación.
 
 - Buscador por producto ('tags' busca en descripcion y nombre)
