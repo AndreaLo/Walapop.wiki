@@ -26,6 +26,7 @@
 - idVendedor (enlaza con USUARIOS)
 - idComprador (enlaza con USUARIOS)
 - idProducto (enlaza con USUARIOS)
+- imagen(url)
 - nombre
 - titulo
 - descrpición
