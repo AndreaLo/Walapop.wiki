@@ -17,12 +17,13 @@
 
 **PRODUCTOS**
 - idVendedor (enlaza con USUARIOS)
+- idComprador (enlaza con USUARIOS)
 - idProducto (enlaza con USUARIOS)
 - nombre
 - titulo
 - descrpición
 - precio
-- fecha
+- fecha_publicacion
 - vendido: booleano
 - activo: boleano //?
 - trato_hecho: boleano //?
@@ -33,21 +34,16 @@
 - intercambio (boleano)
 - hago_envio (boleano)
 - precio_negociable (boleano)
+- comentario_vendedor
+- comentario_comprador
+- puntuacion_vendedor 
+- puntuacion_comprador
+- fechaTransaccion
 
 **CIUDADES**
 - id: key autincr.
 - codigo_postal (enlaza con USUARIOS)
 - nombre
-
-**VALORACIONES**
-- idComprador (enlaza con USUARIOS)
-- idVendedor (enlaza con USUARIOS)
-- idProducto (enlaza con PRODUCTOS)
-- comentario
-- puntuación: (rango 1-5)
-- fecha
-- he_vendido: boleano
-- he_comprado: boleano
 
 **FAVORITOS**
 - idProducto (enlaza con PRODUCTOS)
