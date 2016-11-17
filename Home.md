@@ -41,7 +41,7 @@ También se podrán tanto dar como recibir valoraciones de las transacciones. A 
 - Dar de alta producto (formulario con fotos)
 - Ver producto (ficha producto)
 
-FICHA PRODUCTO (CUANDO LO VAS A COMPRAR)
+**FICHA PRODUCTO** (CUANDO LO VAS A COMPRAR)
         - Favoritos
         - Contador favoritos
         - Compartir
