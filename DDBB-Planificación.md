@@ -30,6 +30,9 @@
 - contador_Favoritos //?
 - contador_Visitas //?
 - idCategoria (enlace con CATEGORIAS)
+- intercambio (boleano)
+- hago_envio (boleano)
+- precio_negociable (boleano)
 
 **CIUDADES**
 - id: key autincr.
