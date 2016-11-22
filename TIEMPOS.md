@@ -1,7 +1,8 @@
 | TAREA | HORAS PREVISTAS | REALES|
 |:-----:|:-----:|:------:|
-|Disseño|2||
-|Maquetación|6||
+|Disseño|2|1|
+|Maquetación|6|1|
+|Creación DDBB|2|2|
 |Formulario registro|2||
 |Login|0.5||
 |Buscador productos (tags)|2|
